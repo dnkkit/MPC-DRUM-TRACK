@@ -31,7 +31,7 @@ Select one part and tap **EDIT START** or **EDIT END**. A thin inner outline app
 
 ## The drummer
 
-All rhythms were performed by a virtual drummer playing a 21-instrument drum kit. The virtual drummer was trained on hundreds of hours of drum performances generated using ACE Studio under the control of OpenAI Codex and personal midi and audio.
+All rhythms were performed by a virtual drummer playing a 21-instrument drum kit. The rhythmic references included drum parts generated in ACE Studio under the control of OpenAI Codex, as well as MIDI sequences and audio recordings created by the plugin's author.
 
 ## License
 
