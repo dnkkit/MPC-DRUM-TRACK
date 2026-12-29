@@ -1,38 +1,49 @@
-MPC DRUM TRACK 1.5
-Standalone MPC Gen 2  /  ARM64  /  MPC OS 3.11
+Pryonix MPC DRUM TRACK 1.5
+Standalone MPC Gen 2 / ARM64 / MPC OS 3.11
 
-INSTALL
+Installation
 
-1. Save a copy of your project and unzip the package. Back up the folder
-   User/Pryonix DRUM TRACK and keep your previous installer for older
-   projects. Pattern references in earlier projects and collections may
-   refer to different performances with the new bank.
+1. Save a copy of your project. Keep the previous installer and back up
+   User/Pryonix DRUM TRACK. Unzip the package on your computer.
+   Leave the four documents on your computer.
 
-   For a new installation, copy both folders to the internal User drive.
-   When updating, replace the whole plugin folder, including its bank.
-   Keep the existing PryonixDTDirect controller if already installed.
-   Use these exact folder names.
+   Copy the individual folders listed below to the internal User drive.
+   Keep the existing VST2 Plugins, MPC Documents and Devices folders
+   and all other plugins in place.
 
-   User/VST2 Plugins/Pryonix - VST - MPC DRUM TRACK
-   User/MPC Documents/Devices/PryonixDTDirect
+   Plugin
+   Open VST2 Plugins in the unpacked package. Copy just the folder
+   Pryonix - VST - MPC DRUM TRACK into User/VST2 Plugins/.
 
-   The plugin and controller use the same internal drive for
-   READ FROM TRACK and WRITE TO TRACK on all four models. Keep the
-   plugin with its included Content/Drums.bin and VST files.
-   Leave User/Pryonix DRUM TRACK in place. It holds MyCollection.dat,
-   MyCollectionComments.dat and PadMap.dat. When moving to another MPC,
-   copy the settings folder separately to keep your collection and map.
-   Leave CHORD TRACK and PryonixCTDirect in place.
+   For an update, first move the old plugin folder outside VST2 Plugins.
+   Copy the new folder in full. Do not merge the two versions.
+
+   Controller
+   On a new installation, open MPC Documents/Devices in the package.
+   Copy PryonixDTDirect into User/MPC Documents/Devices/.
+   If PryonixDTDirect is already installed, leave it in place.
+
+   Keep User/Pryonix DRUM TRACK unchanged. It holds MyCollection.dat,
+   MyCollectionComments.dat and PadMap.dat.
 
 2. In Preferences > Enhancements, turn on Enable Enhancements, External
    Plugin Support and Unverified Controller Scripts. Power the MPC off
-   and back on. Check for MPC DRUM TRACK 1.5 in the top right.
+   and back on. Load MPC DRUM TRACK from External Plugins and check
+   for 1.5 in the top right of the panel.
+
    Open HELP next to DRUMS for the illustrated guide. Tap INDEX to
    return to the topics or DRUMS to return to the track.
-   Try READ and WRITE in a test project first. WRITE replaces the
-   entire ARRANGE clip on the selected Plugin track.
+   Try READ and WRITE in a copy of your project first. WRITE replaces
+   the entire ARRANGE clip on the selected Plugin track.
 
-HEAR YOUR KIT
+Checking an edge
+
+Select a part and tap EDIT START or EDIT END. On an exact eighth note,
+look for the orange pointer on the ruler and a thin outline inside the
+active button. Turn one step away and the outline clears. Turn back to
+check the same position. Each step moves the edge by four ticks.
+
+Hear your kit
 
 3. In ARRANGE, add MPC DRUM TRACK to a Plugin track. DT PREVIEW
    appears after you load the plugin. On the Plugin track, choose
@@ -47,8 +58,8 @@ HEAR YOUR KIT
    an existing project recalls its own assignments without replacing
    the last map. Keep User/Pryonix DRUM TRACK/PadMap.dat when updating.
 
-5. Line up the cursor, tap ADD and open RHYTHMS or FILLS. Tap the library
-   or POOL and turn the encoder. Press the encoder to loop one part or
+5. Line up the cursor, tap ADD and open RHYTHMS or FILLS. Tap RHYTHM,
+   FILL or POOL and turn the encoder. Press the encoder to loop one part or
    a group. On an empty selection, preview waits for the first choice.
    Press again to stop.
 
@@ -59,7 +70,7 @@ HEAR YOUR KIT
    Select a single part on the track to open RHYTHMS or FILLS for that
    part. COUNT-IN opens RHYTHMS. A part marked ? keeps its original type.
    An empty ADD keeps the current page. Tap the other page to switch
-   types, then tap POOL or the library to choose a replacement.
+   types, then tap RHYTHM, FILL or POOL to choose a replacement.
 
    Select a rhythm on the track to see its kick pattern, including extra
    hits. Tap any unwanted KICK cells to broaden the search. Tap RHYTHM
@@ -101,7 +112,7 @@ HEAR YOUR KIT
 
    Select a single part or tap ADD. Set SPEED on RHYTHMS and VEL. on
    any page, even before choosing the first pattern. Both settings stay
-   with this placement as you browse the library or POOL. Select the
+   with this placement as you browse patterns or POOL. Select the
    part again later to change either setting. Other copies stay as played.
    Changing patterns or speed keeps the loop in place and on the beat.
    Shorter parts can leave a gap. Only hits inside the loop are heard.
@@ -160,13 +171,13 @@ MY COLLECTION
    DELETE, then SURE ? removes the link and its comment. A new selection or page
    cancels confirmation. ADD and confirmed DELETE persist even after BACK.
 
-NAME A PART OR GROUP
+Name a part or group
 
    Select one part and tap NAME/MERGE. Enter a name and tap OK.
    The name follows every copy on the track and in its pool. Clear
    the field with the left arrow and tap OK to restore the pattern code.
    The count-in returns to COUNT-IN. A changed GRID performance without
-   a library code returns to ? and keeps its notes.
+   a pattern code returns to ? and keeps its notes.
 
    Select neighbours, tap NAME/MERGE and give them a shared name.
    Tap anywhere in this block to select it, including a rest. To see the
@@ -174,7 +185,7 @@ NAME A PART OR GROUP
    gaps and individual pool entries stay in place. A new group containing
    earlier groups opens directly into the individual parts when cleared.
 
-TRANSFER THE WHOLE ARRANGEMENT
+Transfer the whole arrangement
 
 6. Stop the transport. Keep the DRUM TRACK Plugin track selected in
    ARRANGE. Tap WRITE TO TRACK, then SURE ?! to replace every event in
@@ -205,15 +216,18 @@ TRANSFER THE WHOLE ARRANGEMENT
 Save your MPC project or plugin preset to keep the draft, routing and
 reference to the last write. Saving does not issue WRITE TO TRACK.
 
-BROWSING
+Browsing
 
 Try any rhythm or fill in the current sequence meter. Tap T to search
 for triplets and steady shuffle. Leave Hi-Hat and Ride unselected to
 search the whole kit. The 1/16 filter also finds 32nd-note figures.
 
-LICENSE
+Removing the plugin
+
+Move the plugin folder out of VST2 Plugins and restart the MPC.
+Keep User/Pryonix DRUM TRACK to preserve your collection and pad map.
+
+License
 
 You may use the patterns in your music, including commercial recordings.
-Keep the bank with the complete plugin. See LICENSE and LICENSE-Bank.txt
-in the plugin folder. Third-party notices are in LICENSE-SDK.txt,
-LICENSE-Font.txt and LICENSE-Zig.txt.
+See LICENSE.txt and THIRD-PARTY-NOTICES.txt next to this guide.
