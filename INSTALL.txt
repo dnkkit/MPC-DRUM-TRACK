@@ -3,38 +3,47 @@ Standalone MPC Gen 2 / ARM64 / MPC OS 3.11
 
 Installation
 
-1. Save a copy of your project. Keep the previous installer and back up
-   User/Pryonix DRUM TRACK. Unzip the package on your computer.
-   Leave the four documents on your computer.
+1. Back up your project and any existing User/Pryonix DRUM TRACK/ folder.
+   Save any custom edits to the controller files listed below elsewhere.
+   Unzip the package on your computer. Leave the four documents there.
 
-   Copy the individual folders listed below to the internal User drive.
-   Keep the existing VST2 Plugins, MPC Documents and Devices folders
-   and all other plugins in place.
-
-   Plugin
    Open VST2 Plugins in the unpacked package. Copy just the folder
-   Pryonix - VST - MPC DRUM TRACK into User/VST2 Plugins/.
+   Pryonix - VST - MPC DRUM TRACK into User/VST2 Plugins/ on the
+   internal drive. When updating, first move the old plugin folder
+   outside VST2 Plugins. Copy the new folder in full. Keep all other
+   plugins and the existing User folders in place.
 
-   For an update, first move the old plugin folder outside VST2 Plugins.
-   Copy the new folder in full. Do not merge the two versions.
+   Keep User/Pryonix DRUM TRACK/ on updates. The plugin creates
+   it when needed for MyCollection.dat, MyCollectionComments.dat,
+   PadMap.dat or the temporary User/Pryonix DRUM TRACK/Direct/ folder.
+   Keep personal files out of Direct/. The plugin removes the old
+   User/Pryonix DT Direct/ folder on load only if it is empty.
 
-   Controller
-   On a new installation, open MPC Documents/Devices in the package.
-   Copy PryonixDTDirect into User/MPC Documents/Devices/.
-   If PryonixDTDirect is already installed, leave it in place.
+First launch
 
-   Keep User/Pryonix DRUM TRACK unchanged. It holds MyCollection.dat,
-   MyCollectionComments.dat and PadMap.dat.
+2. In Preferences > Enhancements, make sure Enable Enhancements,
+   External Plugin Support and Unverified Controller Scripts are on.
+   Leave them on.
 
-2. In Preferences > Enhancements, turn on Enable Enhancements, External
-   Plugin Support and Unverified Controller Scripts. Power the MPC off
-   and back on. Load MPC DRUM TRACK from External Plugins and check
-   for 1.5 in the top right of the panel.
+   In an empty project, load MPC DRUM TRACK from External Plugins
+   on a Plugin track. If you are installing MPC CHORD TRACK too,
+   load it on a second Plugin track in the same empty project.
+
+   Close this setup project without saving. Start a new project or
+   open your working project. Loading the plugin once is enough.
+   You can skip opening the editor, tapping READ FROM TRACK or
+   WRITE TO TRACK, changing settings and restarting the MPC.
+
+   The plugin installs its controller automatically. Each time a plugin
+   instance loads, it writes PryonixDTDirect.ini and pryonixDTDirect.lua
+   to User/MPC Documents/Devices/PryonixDTDirect/ on the same drive.
+   It creates missing folders and replaces both files without prompting,
+   including any custom edits. Other controllers stay in place.
 
    Open HELP next to DRUMS for the illustrated guide. Tap INDEX to
    return to the topics or DRUMS to return to the track.
-   Try READ and WRITE in a copy of your project first. WRITE replaces
-   the entire ARRANGE clip on the selected Plugin track.
+   Try transfers in a copy of your project first. WRITE TO TRACK
+   replaces the entire ARRANGE clip on the selected Plugin track.
 
 Checking an edge
 
@@ -222,9 +231,23 @@ Try any rhythm or fill in the current sequence meter. Tap T to search
 for triplets and steady shuffle. Leave Hi-Hat and Ride unselected to
 search the whole kit. The 1/16 filter also finds 32nd-note figures.
 
+Troubleshooting transfers
+
+If the next project shows WRITE NOT CONFIRMED or READ FAILED. DRAFT KEPT,
+stop the transport and check that the correct Plugin track is selected
+in ARRANGE. Check GRID before repeating a write.
+
+If the problem persists, check the two controller files listed above.
+If either is missing, check the installation path and free space, then
+repeat the empty project setup. If both files are present and transfers
+still fail, switch Unverified Controller Scripts off and back on once
+in Preferences > Enhancements. This reloads all unverified scripts.
+
 Removing the plugin
 
-Move the plugin folder out of VST2 Plugins and restart the MPC.
+Move the plugin folder out of VST2 Plugins. To remove the controller
+as well, remove only PryonixDTDirect.ini and pryonixDTDirect.lua from
+User/MPC Documents/Devices/PryonixDTDirect/. Restart the MPC.
 Keep User/Pryonix DRUM TRACK to preserve your collection and pad map.
 
 License

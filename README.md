@@ -6,9 +6,20 @@ Build a drum part on a standalone MPC using your own kit. Mark the kick hits tha
 
 ![MPC DRUM TRACK 1.5 showing an eight-bar arrangement with Verse Riff selected and six kick hits highlighted.](RHYTHMS.png)
 
-## Installation
+## Installation and first launch
 
-MPC DRUM TRACK is free for standalone MPC Gen 2 hardware running MPC OS 3.11. It works offline. Follow [INSTALL.txt](INSTALL.txt) to install the plugin and its controller. Enable **Unverified Controller Scripts** in **Preferences → Enhancements** for track transfers. If you are updating, replace the entire plugin folder and keep your controller, collection, comments and pad map. Keep a backup of your project and previous installer.
+MPC DRUM TRACK is free for standalone MPC Gen 2 (ARM64) running MPC OS 3.11. It works offline. See [INSTALL.txt](INSTALL.txt) for the full setup and troubleshooting guide.
+
+1. Copy only `Pryonix - VST - MPC DRUM TRACK` into `User/VST2 Plugins/` on the internal drive. On updates, replace the whole plugin folder. Keep `User/Pryonix DRUM TRACK/` for your collection, comments and pad map.
+2. In **Preferences > Enhancements**, make sure **External Plugin Support** and **Unverified Controller Scripts** are on. Leave them on.
+3. In an empty project, load MPC DRUM TRACK on a Plugin track. If you are also installing MPC CHORD TRACK, load it on a second Plugin track in the same project.
+4. Close the setup project **without saving**. Start a new project or open your working project. You can skip opening the editor, transferring notes and restarting the MPC.
+
+Temporary track files now use `User/Pryonix DRUM TRACK/Direct/`. The previous `User/Pryonix DT Direct/` folder is removed on load only if it is empty.
+
+Each time you load the plugin, it automatically writes `PryonixDTDirect.ini` and `pryonixDTDirect.lua` to `User/MPC Documents/Devices/PryonixDTDirect/`. This overwrites any edits to those two files without prompting. Back up custom edits before you load the plugin.
+
+The first time you save a favourite in **MY COLLECTION**, the plugin creates `MyCollection.dat` in `User/Pryonix DRUM TRACK/`.
 
 ## Hear your first rhythm
 
